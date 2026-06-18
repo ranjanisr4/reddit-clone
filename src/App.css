@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  min-height: 100vh;
+  background-color: #f6f7f8;
+  color: black;
+  transition: 0.3s;
+}
+
+.dark {
+  background-color: #121212;
+  color: white;
+}
+
+.navbar {
+  background-color: orangered;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+.top-controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px;
+}
+
+.top-controls input {
+  width: 300px;
+  padding: 10px;
+}
+
+.theme-btn {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.create-post {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.create-post input {
+  width: 300px;
+  padding: 10px;
+}
+
+.create-post button {
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.sidebar {
+  transition: all 0.4s ease;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.collapsed {
+  width: 70px;
+  height: 60px;
+}
+
+.expanded {
+  width: 220px;
+  min-height: 250px;
+}
+
+.dark .sidebar {
+  background-color: #1e1e1e;
+}
+
+.sidebar ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.sidebar li {
+  margin: 10px 0;
+}
+
+.feed {
+  flex: 1;
+}
+
+.post-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.dark .post-card {
+  background-color: #1e1e1e;
+}
+
+.post-card h3 {
+  margin-bottom: 10px;
+}
+
+.post-card p {
+  margin-bottom: 10px;
+}
+
+.post-card button {
+  padding: 8px 15px;
+  cursor: pointer;
+}
